@@ -1,11 +1,19 @@
 main:
+
+  - title: Knowledge transmission and fusion in large models: research advances and challenges
+    authors:  <strong>Yan Fan</strong>, Yu Wang, Yan Fan, Yu Wang, Junran Yang, Yifei Xu, Zhichao Zhang, Pengfei Zhu, Weiping Ding, Qinghua Hu
+    conference_short: IF
+    conference:  Information Fuison, 2026.
+    pdf: https://www.sciencedirect.com/science/article/pii/S1566253526006950
+    image: ./assets/img/MSGL.png
+    
   - title: Multi-granularity Superpoint Graph Learning for Weakly Supervised 3D Semantic Segmentation
     authors:  <strong>Yan Fan</strong>, Yu Wang, Pengfei Zhu, Le Hui, Jin Xie, Bin Xiao, and Qinghua Hu
     conference_short: IEEE TMM
     conference:  IEEE Transactions on Multimedia <strong>(IEEE TMM)</strong>, 2025.
-    notes: Early Accept
+    pdf: https://ieeexplore.ieee.org/document/11372214
     image: ./assets/img/MSGL.png
-    code: ttps://github.com/fanyan0411/MSGL
+    code: https://github.com/fanyan0411/MSGL
     
   - title: Reducing Class wise Confusion for Incremental Learning with Disentangled Manifolds
     authors:  Huitong Chen, Yu Wang, <strong>Yan Fan</strong>, Guosong Jiang, Qinghua Hu
